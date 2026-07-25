@@ -16,7 +16,7 @@ const Nav = () => {
         <FaSearch className='text-green-300 ml-3' />
 
         <input
-          className='bg-white w-full border-none outline-none pr-10 '
+          className='bg-white w-full border-none outline-none   '
           type='search' placeholder='Search Your Food' />
       </form>
 
